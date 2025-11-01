@@ -43,8 +43,13 @@ This application takes a research query from the user, uses LangChain with Googl
 │  GET /files/{filename}                                       │
 │      - Serves generated CSV files                            │
 │                                                              │
-└─────────────────────────────────────────────────────────────┘
+└───────────![research_proj](https://github.com/user-attachments/assets/8e81c894-0327-41ff-956a-a61668b91926)
+──────────────────────────────────────────────────┘
+
 ```
+
+<img width="2965" height="2995" alt="research_proj" src="https://github.com/user-attachments/assets/02a57cfa-e716-434a-ad8b-d09a0c822807" />
+
 
 ## 📁 Project Structure
 
